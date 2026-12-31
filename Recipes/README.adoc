@@ -11,6 +11,7 @@ Click on a recipe below to get started.
 
 * link:./Classic_lemon_and_herb_roasted_trout.html[Classic Lemon and Herb Roasted Trout]
 * link:./Härkis_Stew.html[Härkis Stew]
+* link:./pasta_carbonara.html[Pasta Carbonara with Optional Extras]
 * link:./Parmesan_Roasted_Vegetable_Medley.html[Parmesan Roasted Vegetable Medley]
 * link:./quorn_mango_curry_wok.html[Quorn Mango Curry Wok]
 * link:./spicy_hot_lentil_wok_sauce.html[Spicy Hot Lentil Wok Sauce]
